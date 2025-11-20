@@ -1,0 +1,1001 @@
+Member_ID,Full_Name,Department,Role,University,Join_Date,Attendance_Score,Events_Attended,Feedback
+10001,Member_0,Operations,Volunteer,Tech Inst,2021-03-31,101.2,6,Great event!
+10002,Member_1,Marketing,Member,City College,2021-05-27,72.6,6,Food was cold
+10003,Member_2,Finance,Member,City College,2022-12-19,116.5,6,Not relevant to me
+10004,Member_3,Legal,Member,City College,2022-09-24,68.0,5,Excellent workshop
+10005,Member_4,Marketing,Member,Tech Inst,2021-10-07,62.3,3,Hard to find parking
+10006,Member_5,Operations,Member,Private Univ,2023-03-25,79.3,6,Needs more time
+10007,Member_6,Finance,Member,Private Univ,2023-02-08,81.9,4,Well organized
+10008,Member_7,Marketing,Member,City College,2023-08-06,90.3,4,Excellent workshop
+10009,Member_8,Operations,Member,State Univ,2022-07-06,66.0,4,Loved the speaker
+10010,Member_9,Legal,Volunteer,State Univ,2022-04-07,111.3,4,Needs more time
+10011,Member_10,Finance,Member,City College,2021-05-06,112.0,6,Needs more time
+10012,Member_11,HR,Member,Private Univ,2021-04-17,97.7,8,Networking was good
+10013,Member_12,Marketing,Member,State Univ,2021-06-29,52.0,9,Hard to find parking
+10014,Member_13,Marketing,Member,Private Univ,2022-08-06,69.4,5,Networking was good
+10015,Member_14,Legal,Member,State Univ,2021-06-03,78.1,12,Not relevant to me
+10016,Member_15,HR,Member,State Univ,2023-08-13,74.5,10,Hard to find parking
+10017,Member_16,Finance,Member,State Univ,2022-10-16,,2,Hard to find parking
+10018,Member_17,Marketing,Member,Private Univ,2021-11-04,500.0,5,Loved the speaker
+10019,Member_18,Operations,Member,Private Univ,2021-03-26,71.8,5,Well organized
+10020,Member_19,Finance,Member,State Univ,2023-04-29,95.5,2,Great event!
+10021,Member_20,Marketing,Member,City College,2022-02-23,79.0,11,Excellent workshop
+10022,Member_21,Legal,Member,City College,2021-05-27,63.4,6,Not relevant to me
+10023,Member_22,IT,Member,State Univ,2022-02-20,50.7,4,Loved the speaker
+10024,Member_23,Marketing,Member,Private Univ,2021-01-17,87.2,7,Well organized
+10025,Member_24,,Member,Tech Inst,2022-12-12,73.7,5,Great event!
+10026,Member_25,Legal,Volunteer,City College,2023-06-11,73.6,1,Well organized
+10027,Member_26,HR,Member,State Univ,2022-01-17,74.2,3,Hard to find parking
+10028,Member_27,Operations,Member,Private Univ,2022-03-11,78.4,4,Well organized
+10029,Member_28,Legal,Member,Tech Inst,2022-02-17,60.6,4,Well organized
+10030,Member_29,Finance,Member,Private Univ,2021-12-15,102.9,6,Loved the speaker
+10031,Member_30,IT,Volunteer,State Univ,2021-06-11,87.9,3,Needs more time
+10032,Member_31,,Volunteer,City College,2022-11-10,101.6,4,Hard to find parking
+10033,Member_32,Legal,Member,City College,2023-08-31,51.6,5,Needs more time
+10034,Member_33,Legal,Member,Tech Inst,2022-04-16,81.8,5,Excellent workshop
+10035,Member_34,HR,Member,Tech Inst,2023-07-14,66.4,7,Needs more time
+10036,Member_35,,Member,State Univ,2022-08-26,109.5,5,Not relevant to me
+10037,Member_36,Operations,Member,City College,2023-04-25,79.6,5,Not relevant to me
+10038,Member_37,Marketing,Member,Private Univ,2021-12-13,91.0,5,Not relevant to me
+10039,Member_38,Finance,Member,Tech Inst,2023-07-26,,7,Well organized
+10040,Member_39,Marketing,Volunteer,City College,2022-05-28,76.5,3,Great event!
+10041,Member_40,IT,Member,Tech Inst,2023-09-07,66.1,3,Food was cold
+10042,Member_41,Marketing,Member,City College,2021-12-17,,4,Excellent workshop
+10043,Member_42,IT,Volunteer,City College,2022-01-18,75.7,7,Food was cold
+10044,Member_43,Legal,Member,State Univ,2021-06-16,69.3,2,Food was cold
+10045,Member_44,IT,Member,City College,2021-01-04,90.3,10,Needs more time
+10046,Member_45,Finance,Volunteer,City College,2021-06-14,83.4,7,Hard to find parking
+10047,Member_46,IT,Member,Tech Inst,2021-11-23,87.3,9,Too crowded
+10048,Member_47,Operations,Member,City College,2023-09-15,50.8,3,Too crowded
+10049,Member_48,IT,Officer,City College,2021-12-15,93.1,8,Too crowded
+10050,Member_49,HR,Member,Tech Inst,2023-03-16,57.1,4,Excellent workshop
+10051,Member_50,Operations,Member,Private Univ,2021-06-06,68.9,7,Not relevant to me
+10052,Member_51,Legal,Member,Private Univ,2021-03-19,54.4,7,Excellent workshop
+10053,Member_52,Legal,Member,Private Univ,2022-06-21,55.5,5,Needs more time
+10054,Member_53,Marketing,Member,Private Univ,2021-10-26,77.1,5,Well organized
+10055,Member_54,Finance,Member,State Univ,2023-08-16,,2,Too crowded
+10056,Member_55,,Member,Private Univ,2022-09-13,108.0,4,Loved the speaker
+10057,Member_56,Marketing,Member,Private Univ,2021-02-08,68.1,3,Hard to find parking
+10058,Member_57,,Member,City College,2022-10-07,96.5,6,Not relevant to me
+10059,Member_58,Operations,Member,City College,2022-11-21,92.2,4,Too crowded
+10060,Member_59,,Member,State Univ,2023-06-13,73.3,4,Well organized
+10061,Member_60,Operations,Officer,City College,2021-01-15,91.9,2,Food was cold
+10062,Member_61,,Member,Tech Inst,2021-08-12,89.2,8,Great event!
+10063,Member_62,Legal,Member,City College,2022-11-07,80.4,7,Networking was good
+10064,Member_63,Legal,Member,Tech Inst,2023-06-11,64.6,3,Loved the speaker
+10065,Member_64,IT,Member,State Univ,2021-01-15,77.7,3,Great event!
+10066,Member_65,Finance,Member,State Univ,2021-01-06,69.4,6,Networking was good
+10067,Member_66,IT,Member,Private Univ,2021-02-05,68.9,3,Not relevant to me
+10068,Member_67,HR,Officer,Private Univ,2022-10-06,69.9,3,Great event!
+10069,Member_68,,Member,Private Univ,2021-05-03,93.2,4,Needs more time
+10070,Member_69,Operations,Member,Private Univ,2022-02-10,75.6,7,Food was cold
+10071,Member_70,HR,Member,State Univ,2021-02-26,79.1,2,Well organized
+10072,Member_71,Marketing,Member,State Univ,2022-04-27,66.9,5,Well organized
+10073,Member_72,IT,Member,City College,2022-09-14,88.9,3,Well organized
+10074,Member_73,IT,Member,State Univ,2021-01-24,,6,Great event!
+10075,Member_74,Operations,Member,Private Univ,2021-07-16,43.1,6,Excellent workshop
+10076,Member_75,Operations,Officer,State Univ,2021-01-05,,5,Networking was good
+10077,Member_76,Operations,Member,City College,2021-02-02,106.2,7,Excellent workshop
+10078,Member_77,Marketing,Officer,City College,2022-11-26,60.9,4,Loved the speaker
+10079,Member_78,HR,Member,Private Univ,2022-10-18,86.0,8,Too crowded
+10080,Member_79,Marketing,Member,Tech Inst,2021-12-13,98.1,11,Loved the speaker
+10081,Member_80,IT,Member,City College,2023-02-16,64.3,2,Needs more time
+10082,Member_81,HR,Member,Private Univ,2021-12-22,46.6,6,Well organized
+10083,Member_82,Finance,Volunteer,Private Univ,2021-05-07,79.0,8,Great event!
+10084,Member_83,Legal,Officer,State Univ,2021-07-18,95.2,5,Not relevant to me
+10085,Member_84,Finance,Member,Tech Inst,2021-12-01,70.5,3,Loved the speaker
+10086,Member_85,Marketing,Lead,City College,2021-04-11,86.4,3,Food was cold
+10087,Member_86,Marketing,Lead,Private Univ,2022-10-10,92.2,2,Food was cold
+10088,Member_87,Marketing,Member,Tech Inst,2023-02-28,,6,Well organized
+10089,Member_88,HR,Officer,State Univ,2022-02-02,75.3,3,Excellent workshop
+10090,Member_89,IT,Member,State Univ,2022-05-03,,4,Food was cold
+10091,Member_90,IT,Member,Private Univ,2022-07-28,77.7,5,Excellent workshop
+10092,Member_91,Marketing,Member,Tech Inst,2022-03-03,85.3,5,Hard to find parking
+10093,Member_92,IT,Lead,City College,2021-01-10,83.4,6,Too crowded
+10094,Member_93,Operations,Member,City College,2021-05-19,75.1,4,Excellent workshop
+10095,Member_94,IT,Member,Tech Inst,2023-02-15,54.6,5,Food was cold
+10096,Member_95,Operations,Member,Tech Inst,2021-03-09,93.3,8,Excellent workshop
+10097,Member_96,IT,Member,Tech Inst,2021-03-01,84.3,5,Hard to find parking
+10098,Member_97,Marketing,Lead,State Univ,2021-05-10,,7,Food was cold
+10099,Member_98,IT,Lead,Tech Inst,2021-06-09,65.7,4,Needs more time
+10100,Member_99,Finance,Member,State Univ,2022-06-08,109.9,4,Networking was good
+10101,Member_100,Marketing,Member,Private Univ,2022-06-15,66.8,5,Needs more time
+10102,Member_101,Marketing,Member,Tech Inst,2021-09-10,86.2,2,Well organized
+10103,Member_102,Finance,Member,State Univ,2022-02-15,,8,Needs more time
+10104,Member_103,Operations,Member,City College,2023-01-08,42.3,7,Hard to find parking
+10105,Member_104,Legal,Member,Private Univ,2022-09-09,76.6,9,Hard to find parking
+10106,Member_105,IT,Member,State Univ,2023-07-18,75.8,3,Great event!
+10107,Member_106,IT,Member,City College,2023-06-21,59.9,7,Not relevant to me
+10108,Member_107,Marketing,Member,Tech Inst,2021-07-28,66.7,7,Loved the speaker
+10109,Member_108,IT,Member,State Univ,2023-02-11,76.9,3,Networking was good
+10110,Member_109,HR,Member,City College,2022-12-08,83.3,6,Hard to find parking
+10111,Member_110,Finance,Member,City College,2022-09-21,42.8,6,Well organized
+10112,Member_111,Finance,Member,City College,2021-04-07,91.8,4,Too crowded
+10113,Member_112,Finance,Member,City College,2023-03-05,87.2,4,Well organized
+10114,Member_113,HR,Member,City College,2023-03-13,89.1,1,Well organized
+10115,Member_114,Finance,Member,City College,2022-11-29,77.8,1,Food was cold
+10116,Member_115,Marketing,Member,City College,2023-09-27,64.8,6,Networking was good
+10117,Member_116,IT,Member,Tech Inst,2023-07-02,100.0,4,Needs more time
+10118,Member_117,,Member,Tech Inst,2023-06-10,74.0,8,Loved the speaker
+10119,Member_118,Marketing,Officer,State Univ,2021-04-28,66.4,6,Well organized
+10120,Member_119,Legal,Member,State Univ,2021-03-31,79.9,4,Too crowded
+10121,Member_120,HR,Member,Tech Inst,2021-10-30,65.2,4,Too crowded
+10122,Member_121,Marketing,Member,Private Univ,2023-05-24,71.5,5,Hard to find parking
+10123,Member_122,,Member,State Univ,2023-06-17,53.7,3,Excellent workshop
+10124,Member_123,,Member,City College,2021-11-09,83.1,8,Well organized
+10125,Member_124,Finance,Member,Private Univ,2022-06-13,58.7,2,Food was cold
+10126,Member_125,Operations,Member,Tech Inst,2022-10-07,77.5,11,Hard to find parking
+10127,Member_126,IT,Member,State Univ,2022-06-27,77.6,4,Well organized
+10128,Member_127,Operations,Member,Tech Inst,2022-10-31,72.6,6,Food was cold
+10129,Member_128,Legal,Member,City College,2021-08-09,79.1,7,Too crowded
+10130,Member_129,,Member,Private Univ,2022-07-18,77.6,7,Loved the speaker
+10131,Member_130,IT,Member,City College,2021-07-12,63.5,3,Not relevant to me
+10132,Member_131,Marketing,Member,City College,2023-09-28,95.7,4,Not relevant to me
+10133,Member_132,HR,Lead,State Univ,2022-05-02,75.2,6,Needs more time
+10134,Member_133,Legal,Member,Tech Inst,2021-09-11,54.2,0,Hard to find parking
+10135,Member_134,HR,Member,Tech Inst,2021-09-30,96.9,3,Too crowded
+10136,Member_135,HR,Member,Private Univ,2023-01-09,74.3,8,Loved the speaker
+10137,Member_136,,Member,State Univ,2023-08-30,68.9,4,Too crowded
+10138,Member_137,Operations,Officer,Private Univ,2022-01-11,64.8,7,Too crowded
+10139,Member_138,Operations,Member,State Univ,2023-05-02,81.6,6,Well organized
+10140,Member_139,Operations,Member,Tech Inst,2021-11-08,53.2,7,Excellent workshop
+10141,Member_140,Finance,Member,Tech Inst,2023-02-16,59.8,3,Well organized
+10142,Member_141,Operations,Member,Tech Inst,2022-12-12,91.0,5,Needs more time
+10143,Member_142,IT,Member,Tech Inst,2023-03-25,74.8,7,Networking was good
+10144,Member_143,Finance,Member,Private Univ,2023-01-21,84.2,6,Excellent workshop
+10145,Member_144,Finance,Member,Private Univ,2023-09-11,93.5,3,Food was cold
+10146,Member_145,HR,Member,Tech Inst,2021-10-02,65.1,8,Food was cold
+10147,Member_146,Legal,Member,Tech Inst,2023-02-21,97.4,4,Networking was good
+10148,Member_147,Legal,Volunteer,Private Univ,2023-07-06,91.9,8,Food was cold
+10149,Member_148,Finance,Member,Private Univ,2021-10-15,37.9,3,Loved the speaker
+10150,Member_149,IT,Member,Private Univ,2022-06-18,54.7,5,Not relevant to me
+10151,Member_150,Finance,Member,State Univ,2022-03-02,102.3,3,Needs more time
+10152,Member_151,Legal,Member,Tech Inst,2022-12-06,77.4,4,Loved the speaker
+10153,Member_152,,Member,Private Univ,2022-12-03,100.1,3,Loved the speaker
+10154,Member_153,Operations,Member,City College,2021-01-01,80.6,2,Great event!
+10155,Member_154,Legal,Member,Private Univ,2022-05-12,83.0,4,Well organized
+10156,Member_155,,Member,Tech Inst,2021-08-22,79.5,4,Hard to find parking
+10157,Member_156,HR,Volunteer,Private Univ,2022-07-20,84.9,5,Well organized
+10158,Member_157,IT,Officer,Tech Inst,2021-05-24,92.6,5,Excellent workshop
+10159,Member_158,,Volunteer,Private Univ,2023-01-26,89.9,5,Well organized
+10160,Member_159,HR,Member,Private Univ,2023-08-03,86.6,4,Not relevant to me
+10161,Member_160,HR,Member,State Univ,2021-06-22,68.1,4,Hard to find parking
+10162,Member_161,,Member,City College,2022-06-17,95.4,6,Excellent workshop
+10163,Member_162,Finance,Member,City College,2021-05-31,69.8,4,Networking was good
+10164,Member_163,Finance,Member,City College,2022-03-06,66.9,4,Excellent workshop
+10165,Member_164,Legal,Member,Tech Inst,2022-09-04,74.2,4,Needs more time
+10166,Member_165,HR,Lead,City College,2023-07-24,101.0,8,Too crowded
+10167,Member_166,Finance,Member,City College,2022-07-01,73.6,7,Great event!
+10168,Member_167,Legal,Member,State Univ,2021-10-01,94.3,3,Well organized
+10169,Member_168,Marketing,Volunteer,State Univ,2023-04-26,72.3,3,Hard to find parking
+10170,Member_169,,Member,Tech Inst,2023-05-02,55.0,5,Needs more time
+10171,Member_170,Legal,Officer,State Univ,2021-06-01,57.0,3,Hard to find parking
+10172,Member_171,Marketing,Member,State Univ,2023-07-08,85.1,10,Excellent workshop
+10173,Member_172,HR,Member,State Univ,2022-11-20,85.1,6,Too crowded
+10174,Member_173,Finance,Member,State Univ,2021-05-17,,5,Needs more time
+10175,Member_174,Operations,Lead,State Univ,2022-06-08,87.8,4,Food was cold
+10176,Member_175,HR,Member,Tech Inst,2023-02-15,63.5,4,Well organized
+10177,Member_176,Operations,Member,City College,2023-02-12,67.4,2,Well organized
+10178,Member_177,Legal,Member,Private Univ,2021-06-14,90.8,4,Excellent workshop
+10179,Member_178,Operations,Volunteer,Tech Inst,2023-02-26,74.4,4,Networking was good
+10180,Member_179,IT,Member,Tech Inst,2022-10-01,84.9,5,Not relevant to me
+10181,Member_180,Operations,Lead,State Univ,2022-05-26,81.8,2,Hard to find parking
+10182,Member_181,Finance,Member,City College,2021-05-24,64.8,3,Hard to find parking
+10183,Member_182,IT,Member,City College,2021-12-19,99.1,6,Food was cold
+10184,Member_183,HR,Member,Tech Inst,2022-04-18,86.9,6,Needs more time
+10185,Member_184,,Member,State Univ,2023-02-13,79.2,5,Not relevant to me
+10186,Member_185,Legal,Member,Tech Inst,2021-09-23,90.0,4,Great event!
+10187,Member_186,Finance,Member,City College,2022-06-01,83.0,3,Too crowded
+10188,Member_187,Marketing,Member,Tech Inst,2021-10-21,98.2,12,Too crowded
+10189,Member_188,HR,Officer,State Univ,2023-08-12,62.6,3,Needs more time
+10190,Member_189,IT,Member,Tech Inst,2022-12-26,76.3,4,Excellent workshop
+10191,Member_190,Finance,Member,Private Univ,2021-10-12,55.0,7,Food was cold
+10192,Member_191,Marketing,Member,State Univ,2022-09-06,61.0,9,Excellent workshop
+10193,Member_192,Marketing,Member,State Univ,2022-08-17,60.1,8,Hard to find parking
+10194,Member_193,Finance,Member,Private Univ,2022-02-03,90.1,5,Excellent workshop
+10195,Member_194,Marketing,Lead,Tech Inst,2022-06-18,67.9,4,Food was cold
+10196,Member_195,HR,Member,Private Univ,2022-07-16,67.1,3,Great event!
+10197,Member_196,,Volunteer,Tech Inst,2022-08-07,88.5,7,Well organized
+10198,Member_197,Marketing,Member,State Univ,2022-04-09,62.5,6,Hard to find parking
+10199,Member_198,Legal,Member,Tech Inst,2023-04-05,71.2,3,Loved the speaker
+10200,Member_199,,Member,State Univ,2021-03-01,65.2,6,Loved the speaker
+10201,Member_200,Operations,Member,City College,2021-09-09,67.8,4,Great event!
+10202,Member_201,Marketing,Member,State Univ,2023-08-21,86.4,1,Not relevant to me
+10203,Member_202,HR,Member,Private Univ,2023-08-06,69.0,8,Loved the speaker
+10204,Member_203,Legal,Officer,City College,2021-12-31,74.9,10,Excellent workshop
+10205,Member_204,HR,Member,Private Univ,2023-01-13,50.4,3,Needs more time
+10206,Member_205,IT,Member,City College,2023-08-26,57.5,5,Excellent workshop
+10207,Member_206,Finance,Officer,State Univ,2021-10-26,82.2,3,Loved the speaker
+10208,Member_207,,Volunteer,State Univ,2021-05-24,67.4,5,Loved the speaker
+10209,Member_208,,Member,Private Univ,2023-04-07,62.6,4,Loved the speaker
+10210,Member_209,IT,Member,City College,2023-09-21,80.5,9,Great event!
+10211,Member_210,HR,Member,City College,2021-10-08,70.4,2,Too crowded
+10212,Member_211,Finance,Member,Tech Inst,2023-03-30,84.6,7,Loved the speaker
+10213,Member_212,Marketing,Member,City College,2022-07-22,84.6,3,Food was cold
+10214,Member_213,Operations,Lead,Tech Inst,2022-06-12,92.6,3,Hard to find parking
+10215,Member_214,IT,Officer,Private Univ,2022-10-04,64.5,6,Great event!
+10216,Member_215,Legal,Member,City College,2021-08-05,47.8,2,Networking was good
+10217,Member_216,Operations,Member,City College,2022-08-11,79.8,4,Hard to find parking
+10218,Member_217,Legal,Member,City College,2022-08-03,63.9,1,Well organized
+10219,Member_218,HR,Member,City College,2022-03-13,81.8,6,Excellent workshop
+10220,Member_219,HR,Member,Tech Inst,2023-02-18,86.1,8,Too crowded
+10221,Member_220,IT,Member,Private Univ,2021-09-18,65.3,10,Not relevant to me
+10222,Member_221,HR,Officer,City College,2021-12-25,72.8,5,Great event!
+10223,Member_222,Operations,Member,City College,2022-12-16,76.6,4,Too crowded
+10224,Member_223,Operations,Member,City College,2021-12-26,64.9,5,Great event!
+10225,Member_224,Operations,Volunteer,City College,2021-02-12,74.9,7,Hard to find parking
+10226,Member_225,Legal,Member,Tech Inst,2021-02-18,92.0,7,Well organized
+10227,Member_226,Legal,Member,Private Univ,2022-09-18,82.1,2,Networking was good
+10228,Member_227,Legal,Volunteer,State Univ,2022-08-22,61.4,7,Food was cold
+10229,Member_228,Finance,Member,Tech Inst,2021-04-18,109.1,11,Not relevant to me
+10230,Member_229,Marketing,Member,Private Univ,2021-11-08,75.9,6,Food was cold
+10231,Member_230,Finance,Officer,City College,2023-03-20,75.0,3,Well organized
+10232,Member_231,Legal,Member,State Univ,2022-04-09,,2,Great event!
+10233,Member_232,HR,Member,Tech Inst,2023-05-15,100.6,7,Great event!
+10234,Member_233,Finance,Volunteer,Private Univ,2022-11-06,74.8,3,Excellent workshop
+10235,Member_234,HR,Lead,City College,2021-01-05,66.8,5,Needs more time
+10236,Member_235,IT,Lead,Tech Inst,2022-05-01,67.2,2,Loved the speaker
+10237,Member_236,HR,Member,Tech Inst,2023-09-24,72.3,6,Great event!
+10238,Member_237,HR,Volunteer,City College,2021-08-20,57.8,5,Networking was good
+10239,Member_238,HR,Officer,City College,2023-01-16,102.0,5,Great event!
+10240,Member_239,Finance,Volunteer,State Univ,2021-09-21,66.3,4,Hard to find parking
+10241,Member_240,IT,Lead,State Univ,2021-08-17,84.6,2,Excellent workshop
+10242,Member_241,HR,Member,Private Univ,2023-01-14,65.9,5,Loved the speaker
+10243,Member_242,Marketing,Volunteer,State Univ,2023-08-18,72.5,4,Too crowded
+10244,Member_243,,Member,Tech Inst,2022-11-15,97.7,5,Not relevant to me
+10245,Member_244,Legal,Volunteer,City College,2023-03-01,55.5,7,Food was cold
+10246,Member_245,Marketing,Member,Private Univ,2022-12-03,75.6,4,Food was cold
+10247,Member_246,HR,Member,City College,2022-10-15,72.4,5,Excellent workshop
+10248,Member_247,IT,Member,Private Univ,2022-07-07,78.0,6,Networking was good
+10249,Member_248,,Officer,Private Univ,2023-08-15,98.5,7,Excellent workshop
+10250,Member_249,IT,Member,State Univ,2022-05-14,75.5,6,Excellent workshop
+10251,Member_250,HR,Volunteer,Tech Inst,2021-07-15,87.3,5,Hard to find parking
+10252,Member_251,IT,Lead,City College,2022-05-24,44.3,5,Excellent workshop
+10253,Member_252,Marketing,Member,Tech Inst,2022-09-06,66.6,3,Hard to find parking
+10254,Member_253,Legal,Member,Private Univ,2021-09-09,66.1,5,Great event!
+10255,Member_254,Marketing,Member,State Univ,2021-06-10,70.5,4,Needs more time
+10256,Member_255,IT,Volunteer,Private Univ,2021-02-14,64.3,8,Loved the speaker
+10257,Member_256,,Member,Tech Inst,2022-09-18,109.8,5,Hard to find parking
+10258,Member_257,IT,Member,City College,2022-06-30,74.0,5,Well organized
+10259,Member_258,Operations,Member,Private Univ,2022-07-01,66.4,6,Excellent workshop
+10260,Member_259,HR,Member,State Univ,2022-01-19,83.0,5,Excellent workshop
+10261,Member_260,Legal,Officer,City College,2023-03-02,64.3,4,Needs more time
+10262,Member_261,,Member,Private Univ,2021-04-11,54.9,7,Great event!
+10263,Member_262,Operations,Volunteer,State Univ,2021-05-24,102.2,5,Great event!
+10264,Member_263,IT,Member,State Univ,2021-06-24,100.1,4,Great event!
+10265,Member_264,HR,Member,Tech Inst,2022-03-29,73.6,7,Networking was good
+10266,Member_265,IT,Member,Private Univ,2022-11-08,74.6,4,Great event!
+10267,Member_266,HR,Member,State Univ,2021-11-08,49.4,3,Hard to find parking
+10268,Member_267,Finance,Volunteer,City College,2021-02-18,61.3,1,Great event!
+10269,Member_268,Operations,Member,Tech Inst,2022-10-18,49.9,3,Loved the speaker
+10270,Member_269,IT,Member,Private Univ,2022-06-17,101.5,2,Networking was good
+10271,Member_270,HR,Member,State Univ,2023-07-05,70.0,9,Excellent workshop
+10272,Member_271,Finance,Member,City College,2023-03-26,85.2,6,Well organized
+10273,Member_272,Legal,Lead,Tech Inst,2021-06-24,57.8,6,Loved the speaker
+10274,Member_273,Operations,Member,Tech Inst,2023-03-15,60.5,5,Hard to find parking
+10275,Member_274,Marketing,Member,State Univ,2021-10-15,53.1,6,Great event!
+10276,Member_275,IT,Officer,State Univ,2021-12-19,62.8,6,Needs more time
+10277,Member_276,Legal,Member,City College,2022-06-07,77.7,3,Networking was good
+10278,Member_277,Finance,Officer,Private Univ,2021-06-14,64.7,8,Food was cold
+10279,Member_278,HR,Member,State Univ,2022-12-02,63.5,2,Networking was good
+10280,Member_279,Marketing,Member,Private Univ,2021-05-19,86.0,7,Networking was good
+10281,Member_280,Finance,Officer,State Univ,2021-12-21,92.2,5,Loved the speaker
+10282,Member_281,HR,Member,City College,2021-02-10,75.3,8,Too crowded
+10283,Member_282,Marketing,Volunteer,City College,2023-03-12,76.9,4,Well organized
+10284,Member_283,Marketing,Member,Tech Inst,2021-05-22,70.7,3,Too crowded
+10285,Member_284,Legal,Officer,Tech Inst,2021-03-20,85.5,5,Too crowded
+10286,Member_285,Operations,Member,Tech Inst,2023-04-19,100.2,5,Not relevant to me
+10287,Member_286,Legal,Officer,Private Univ,2023-08-01,93.7,7,Hard to find parking
+10288,Member_287,HR,Member,State Univ,2023-02-15,63.6,5,Well organized
+10289,Member_288,HR,Member,State Univ,2023-02-17,92.5,5,Great event!
+10290,Member_289,Operations,Member,Tech Inst,2021-12-30,66.7,4,Great event!
+10291,Member_290,Legal,Volunteer,City College,2021-01-20,101.2,2,Too crowded
+10292,Member_291,Marketing,Member,City College,2021-03-19,99.6,2,Great event!
+10293,Member_292,Finance,Member,State Univ,2022-02-07,60.0,6,Needs more time
+10294,Member_293,Operations,Member,Tech Inst,2022-07-17,71.0,5,Loved the speaker
+10295,Member_294,Operations,Member,Tech Inst,2023-08-21,113.1,1,Too crowded
+10296,Member_295,Finance,Member,Tech Inst,2023-01-25,87.6,3,Loved the speaker
+10297,Member_296,IT,Member,State Univ,2021-07-12,50.7,2,Too crowded
+10298,Member_297,Legal,Lead,Tech Inst,2023-08-30,83.7,5,Food was cold
+10299,Member_298,Finance,Member,Private Univ,2021-05-10,101.4,7,Great event!
+10300,Member_299,IT,Member,Tech Inst,2022-01-21,67.9,3,Too crowded
+10301,Member_300,Operations,Member,State Univ,2022-05-16,88.2,9,Well organized
+10302,Member_301,Legal,Member,State Univ,2021-11-16,70.2,4,Food was cold
+10303,Member_302,IT,Member,City College,2021-02-12,65.2,8,Excellent workshop
+10304,Member_303,HR,Member,City College,2023-07-10,86.9,3,Networking was good
+10305,Member_304,Finance,Lead,Private Univ,2023-04-06,55.5,2,Too crowded
+10306,Member_305,HR,Member,Private Univ,2021-05-03,76.1,5,Loved the speaker
+10307,Member_306,Legal,Volunteer,Private Univ,2022-09-07,73.7,1,Great event!
+10308,Member_307,Operations,Member,Tech Inst,2022-07-22,65.3,5,Great event!
+10309,Member_308,Operations,Officer,Private Univ,2023-07-20,62.8,7,Hard to find parking
+10310,Member_309,Operations,Member,Private Univ,2022-12-03,70.8,5,Networking was good
+10311,Member_310,Operations,Officer,Tech Inst,2022-06-19,91.7,1,Too crowded
+10312,Member_311,HR,Officer,Private Univ,2021-07-22,96.0,2,Excellent workshop
+10313,Member_312,Marketing,Officer,City College,2023-01-17,89.5,4,Excellent workshop
+10314,Member_313,IT,Member,Private Univ,2021-06-03,58.3,5,Loved the speaker
+10315,Member_314,Marketing,Officer,Tech Inst,2021-01-05,107.3,3,Well organized
+10316,Member_315,Finance,Member,Private Univ,2021-07-18,79.5,4,Great event!
+10317,Member_316,Operations,Volunteer,City College,2023-04-22,90.5,5,Networking was good
+10318,Member_317,Marketing,Member,Tech Inst,2022-01-09,73.0,2,Hard to find parking
+10319,Member_318,Marketing,Member,Private Univ,2022-07-18,99.0,2,Too crowded
+10320,Member_319,Finance,Lead,City College,2022-07-21,82.9,9,Networking was good
+10321,Member_320,Legal,Member,Private Univ,2022-04-10,63.6,2,Great event!
+10322,Member_321,Marketing,Member,City College,2022-04-14,95.0,6,Loved the speaker
+10323,Member_322,Marketing,Lead,Tech Inst,2022-01-02,56.3,6,Too crowded
+10324,Member_323,IT,Lead,Tech Inst,2023-08-26,75.9,4,Loved the speaker
+10325,Member_324,Marketing,Member,State Univ,2021-04-30,95.1,2,Too crowded
+10326,Member_325,Finance,Member,State Univ,2022-12-09,55.8,5,Too crowded
+10327,Member_326,Operations,Member,Private Univ,2023-09-02,78.4,5,Great event!
+10328,Member_327,Finance,Member,City College,2023-06-07,73.8,3,Needs more time
+10329,Member_328,Legal,Volunteer,City College,2023-03-16,76.1,6,Needs more time
+10330,Member_329,,Member,Tech Inst,2022-08-17,75.0,5,Needs more time
+10331,Member_330,Legal,Member,State Univ,2023-08-16,,4,Loved the speaker
+10332,Member_331,IT,Officer,City College,2023-04-28,89.8,7,Needs more time
+10333,Member_332,IT,Member,City College,2023-01-12,60.4,7,Not relevant to me
+10334,Member_333,IT,Member,Private Univ,2021-07-31,84.4,4,Excellent workshop
+10335,Member_334,,Officer,Tech Inst,2021-12-20,95.4,6,Needs more time
+10336,Member_335,Marketing,Member,City College,2022-04-03,65.9,3,Needs more time
+10337,Member_336,Legal,Member,Tech Inst,2022-09-06,82.9,3,Food was cold
+10338,Member_337,HR,Volunteer,City College,2021-09-15,68.9,7,Well organized
+10339,Member_338,Finance,Member,City College,2021-08-20,66.9,3,Networking was good
+10340,Member_339,,Officer,City College,2023-06-15,61.1,3,Excellent workshop
+10341,Member_340,Legal,Lead,Tech Inst,2021-05-03,74.0,2,Hard to find parking
+10342,Member_341,Finance,Member,Tech Inst,2022-05-09,80.5,3,Excellent workshop
+10343,Member_342,Legal,Volunteer,State Univ,2021-06-21,50.5,6,Great event!
+10344,Member_343,Marketing,Volunteer,Private Univ,2023-09-17,76.4,8,Networking was good
+10345,Member_344,Finance,Member,State Univ,2022-06-25,98.8,4,Excellent workshop
+10346,Member_345,Operations,Member,City College,2021-07-25,57.2,1,Not relevant to me
+10347,Member_346,HR,Volunteer,State Univ,2021-09-09,82.4,9,Too crowded
+10348,Member_347,Finance,Member,Private Univ,2021-09-30,66.2,2,Food was cold
+10349,Member_348,,Volunteer,State Univ,2022-04-19,87.5,6,Networking was good
+10350,Member_349,Operations,Member,Private Univ,2022-04-17,75.9,3,Not relevant to me
+10351,Member_350,IT,Officer,Tech Inst,2022-03-11,74.0,5,Hard to find parking
+10352,Member_351,Marketing,Member,Private Univ,2023-01-29,91.5,9,Networking was good
+10353,Member_352,,Member,Tech Inst,2022-08-10,75.3,6,Food was cold
+10354,Member_353,HR,Lead,City College,2022-12-08,73.7,7,Too crowded
+10355,Member_354,Legal,Member,City College,2021-01-18,96.7,5,Well organized
+10356,Member_355,HR,Member,City College,2021-06-25,75.5,6,Great event!
+10357,Member_356,Operations,Lead,Tech Inst,2023-03-07,70.2,11,Not relevant to me
+10358,Member_357,Legal,Member,State Univ,2023-06-21,74.8,6,Excellent workshop
+10359,Member_358,Operations,Member,City College,2021-02-13,83.3,8,Excellent workshop
+10360,Member_359,HR,Officer,Private Univ,2023-07-07,73.6,2,Needs more time
+10361,Member_360,IT,Lead,Private Univ,2023-07-23,90.2,6,Loved the speaker
+10362,Member_361,IT,Member,State Univ,2022-02-01,79.2,4,Networking was good
+10363,Member_362,Finance,Member,Private Univ,2023-09-20,90.5,10,Food was cold
+10364,Member_363,Finance,Member,State Univ,2021-12-13,,6,Well organized
+10365,Member_364,IT,Officer,Tech Inst,2023-06-26,77.2,2,Loved the speaker
+10366,Member_365,IT,Member,Private Univ,2022-05-30,69.6,4,Food was cold
+10367,Member_366,Operations,Officer,City College,2021-10-31,95.5,6,Excellent workshop
+10368,Member_367,Operations,Volunteer,Tech Inst,2021-10-23,96.7,4,Networking was good
+10369,Member_368,IT,Member,Private Univ,2021-11-30,45.5,5,Loved the speaker
+10370,Member_369,Marketing,Member,State Univ,2023-06-25,66.0,4,Food was cold
+10371,Member_370,HR,Volunteer,Tech Inst,2022-03-16,88.0,5,Too crowded
+10372,Member_371,HR,Member,City College,2021-05-11,72.0,5,Networking was good
+10373,Member_372,Operations,Member,Tech Inst,2023-01-21,95.3,4,Well organized
+10374,Member_373,Operations,Member,State Univ,2023-09-03,78.2,1,Loved the speaker
+10375,Member_374,Marketing,Member,State Univ,2023-06-16,39.4,5,Networking was good
+10376,Member_375,Operations,Member,State Univ,2022-01-16,81.6,2,Needs more time
+10377,Member_376,HR,Member,Tech Inst,2022-07-26,47.2,4,Great event!
+10378,Member_377,Operations,Lead,State Univ,2022-05-11,90.3,4,Too crowded
+10379,Member_378,Marketing,Member,Private Univ,2022-10-25,79.7,2,Loved the speaker
+10380,Member_379,,Member,City College,2022-07-24,65.1,4,Networking was good
+10381,Member_380,,Lead,Private Univ,2022-12-22,54.8,6,Food was cold
+10382,Member_381,Finance,Lead,City College,2021-08-21,90.7,5,Great event!
+10383,Member_382,HR,Member,Tech Inst,2021-02-10,71.1,6,Networking was good
+10384,Member_383,Legal,Member,City College,2022-02-24,84.6,2,Food was cold
+10385,Member_384,HR,Member,State Univ,2021-08-05,65.2,3,Networking was good
+10386,Member_385,IT,Member,Private Univ,2021-03-11,99.3,7,Food was cold
+10387,Member_386,Operations,Member,Tech Inst,2023-07-01,80.2,7,Networking was good
+10388,Member_387,IT,Member,City College,2021-12-18,75.8,6,Well organized
+10389,Member_388,Finance,Member,State Univ,2023-06-12,55.7,6,Food was cold
+10390,Member_389,Operations,Member,Tech Inst,2022-06-20,76.9,2,Hard to find parking
+10391,Member_390,Finance,Officer,State Univ,2022-09-17,96.7,4,Well organized
+10392,Member_391,IT,Member,State Univ,2021-02-08,75.5,4,Too crowded
+10393,Member_392,HR,Member,City College,2022-05-14,61.6,6,Not relevant to me
+10394,Member_393,IT,Member,City College,2021-04-25,72.4,4,Networking was good
+10395,Member_394,Operations,Officer,State Univ,2021-11-17,73.2,3,Too crowded
+10396,Member_395,Finance,Member,Tech Inst,2022-08-16,78.9,7,Not relevant to me
+10397,Member_396,Legal,Member,City College,2021-09-25,80.5,4,Too crowded
+10398,Member_397,Legal,Lead,City College,2022-11-19,83.5,5,Excellent workshop
+10399,Member_398,IT,Member,City College,2023-03-15,79.1,4,Not relevant to me
+10400,Member_399,IT,Member,Tech Inst,2021-05-17,92.1,6,Too crowded
+10401,Member_400,Marketing,Member,State Univ,2022-08-12,73.9,7,Loved the speaker
+10402,Member_401,Marketing,Member,State Univ,2021-09-24,92.6,1,Excellent workshop
+10403,Member_402,Finance,Officer,City College,2022-08-12,50.2,9,Loved the speaker
+10404,Member_403,IT,Member,Private Univ,2021-12-02,70.7,6,Great event!
+10405,Member_404,HR,Officer,City College,2021-02-14,43.2,5,Well organized
+10406,Member_405,IT,Member,Tech Inst,2021-10-09,75.3,8,Loved the speaker
+10407,Member_406,Finance,Member,Tech Inst,2023-01-27,70.7,7,Hard to find parking
+10408,Member_407,Finance,Member,State Univ,2022-02-08,69.3,6,Excellent workshop
+10409,Member_408,IT,Volunteer,City College,2023-03-28,48.1,4,Not relevant to me
+10410,Member_409,HR,Member,Private Univ,2022-11-27,76.8,4,Too crowded
+10411,Member_410,Operations,Member,Tech Inst,2022-02-27,75.7,5,Excellent workshop
+10412,Member_411,IT,Volunteer,Private Univ,2022-11-03,77.0,8,Too crowded
+10413,Member_412,Legal,Member,Private Univ,2023-06-17,73.1,4,Not relevant to me
+10414,Member_413,Finance,Lead,Private Univ,2022-04-30,68.2,4,Needs more time
+10415,Member_414,Operations,Member,City College,2022-09-17,109.4,4,Too crowded
+10416,Member_415,HR,Member,City College,2022-01-22,79.2,1,Food was cold
+10417,Member_416,Legal,Member,City College,2021-01-29,,4,Excellent workshop
+10418,Member_417,Operations,Member,Private Univ,2021-05-28,81.9,2,Not relevant to me
+10419,Member_418,IT,Member,Tech Inst,2023-07-18,79.5,9,Food was cold
+10420,Member_419,IT,Member,State Univ,2023-03-23,70.9,1,Networking was good
+10421,Member_420,IT,Member,Tech Inst,2021-07-01,47.7,4,Needs more time
+10422,Member_421,Marketing,Member,City College,2022-12-27,,6,Great event!
+10423,Member_422,IT,Officer,Tech Inst,2022-01-28,87.4,3,Loved the speaker
+10424,Member_423,Finance,Member,Tech Inst,2022-07-26,48.1,7,Not relevant to me
+10425,Member_424,HR,Member,Tech Inst,2023-07-27,92.1,4,Networking was good
+10426,Member_425,Operations,Volunteer,State Univ,2021-01-23,,6,Too crowded
+10427,Member_426,HR,Member,City College,2023-01-27,69.9,5,Networking was good
+10428,Member_427,,Member,Tech Inst,2022-01-12,86.7,7,Too crowded
+10429,Member_428,HR,Member,State Univ,2022-10-27,88.1,7,Too crowded
+10430,Member_429,Finance,Member,City College,2021-06-19,85.7,6,Loved the speaker
+10431,Member_430,Marketing,Member,Private Univ,2021-01-04,70.2,3,Excellent workshop
+10432,Member_431,Legal,Officer,Tech Inst,2021-09-12,63.4,3,Not relevant to me
+10433,Member_432,Legal,Member,City College,2021-09-01,37.6,6,Great event!
+10434,Member_433,Marketing,Lead,Private Univ,2022-03-09,81.5,2,Excellent workshop
+10435,Member_434,HR,Lead,Tech Inst,2022-12-18,58.1,3,Loved the speaker
+10436,Member_435,Marketing,Member,State Univ,2023-05-25,86.7,6,Networking was good
+10437,Member_436,Finance,Member,Tech Inst,2021-08-08,90.1,2,Not relevant to me
+10438,Member_437,HR,Member,City College,2021-07-21,77.7,3,Well organized
+10439,Member_438,Legal,Member,City College,2021-12-26,60.7,5,Networking was good
+10440,Member_439,Finance,Officer,City College,2021-09-25,81.4,5,Excellent workshop
+10441,Member_440,,Volunteer,City College,2023-01-09,,5,Networking was good
+10442,Member_441,HR,Lead,State Univ,2023-05-09,57.9,5,Hard to find parking
+10443,Member_442,Finance,Member,Private Univ,2023-01-26,75.8,8,Needs more time
+10444,Member_443,Finance,Member,State Univ,2022-04-26,60.4,4,Loved the speaker
+10445,Member_444,HR,Volunteer,State Univ,2021-12-18,72.8,5,Loved the speaker
+10446,Member_445,IT,Officer,State Univ,2022-05-26,91.8,6,Food was cold
+10447,Member_446,IT,Member,Tech Inst,2021-01-29,77.0,4,Too crowded
+10448,Member_447,IT,Member,Tech Inst,2022-11-16,69.4,6,Hard to find parking
+10449,Member_448,HR,Member,State Univ,2022-08-14,81.2,4,Excellent workshop
+10450,Member_449,HR,Member,City College,2021-05-13,89.8,6,Well organized
+10451,Member_450,Operations,Member,Tech Inst,2022-07-10,,2,Needs more time
+10452,Member_451,Marketing,Lead,State Univ,2021-04-12,72.0,7,Loved the speaker
+10453,Member_452,Finance,Member,Private Univ,2021-03-17,74.8,6,Great event!
+10454,Member_453,Finance,Member,City College,2023-05-08,71.4,2,Excellent workshop
+10455,Member_454,Marketing,Officer,State Univ,2023-01-24,500.0,11,Needs more time
+10456,Member_455,Legal,Member,Tech Inst,2023-03-06,,4,Well organized
+10457,Member_456,HR,Member,Tech Inst,2023-08-10,91.2,7,Not relevant to me
+10458,Member_457,HR,Officer,Private Univ,2023-02-07,74.6,2,Food was cold
+10459,Member_458,IT,Member,Tech Inst,2021-05-27,85.0,8,Food was cold
+10460,Member_459,HR,Volunteer,City College,2021-08-26,65.9,9,Well organized
+10461,Member_460,Operations,Member,Private Univ,2023-01-30,70.8,9,Well organized
+10462,Member_461,HR,Member,Private Univ,2021-05-10,57.4,6,Well organized
+10463,Member_462,IT,Officer,Private Univ,2022-12-13,58.1,8,Not relevant to me
+10464,Member_463,IT,Lead,Tech Inst,2021-01-09,71.5,3,Not relevant to me
+10465,Member_464,Legal,Member,State Univ,2022-12-20,80.4,7,Loved the speaker
+10466,Member_465,Operations,Member,Tech Inst,2021-02-11,65.1,6,Well organized
+10467,Member_466,Finance,Member,Private Univ,2022-02-08,,7,Too crowded
+10468,Member_467,Operations,Member,City College,2022-01-27,74.4,5,Hard to find parking
+10469,Member_468,,Officer,City College,2022-12-07,88.4,6,Food was cold
+10470,Member_469,Finance,Member,Tech Inst,2023-01-27,68.4,4,Excellent workshop
+10471,Member_470,,Member,City College,2021-11-16,66.4,4,Needs more time
+10472,Member_471,Legal,Lead,Tech Inst,2021-03-31,82.3,1,Loved the speaker
+10473,Member_472,Legal,Member,State Univ,2022-10-27,71.0,5,Food was cold
+10474,Member_473,Marketing,Member,Tech Inst,2023-02-25,,7,Excellent workshop
+10475,Member_474,,Member,State Univ,2022-05-30,64.2,8,Well organized
+10476,Member_475,Operations,Member,Private Univ,2021-10-29,56.4,3,Great event!
+10477,Member_476,,Member,City College,2022-02-09,94.9,6,Needs more time
+10478,Member_477,HR,Member,Private Univ,2022-12-25,68.1,4,Food was cold
+10479,Member_478,Marketing,Member,City College,2022-08-31,71.8,7,Excellent workshop
+10480,Member_479,Marketing,Member,City College,2022-03-21,91.3,4,Well organized
+10481,Member_480,,Volunteer,State Univ,2022-01-30,93.5,3,Not relevant to me
+10482,Member_481,Finance,Member,Tech Inst,2021-04-21,99.4,2,Not relevant to me
+10483,Member_482,Marketing,Officer,Private Univ,2023-01-14,87.4,4,Networking was good
+10484,Member_483,Operations,Member,Private Univ,2021-04-24,70.9,4,Too crowded
+10485,Member_484,IT,Officer,Private Univ,2022-05-29,77.4,7,Food was cold
+10486,Member_485,Legal,Member,State Univ,2023-05-17,85.3,2,Loved the speaker
+10487,Member_486,,Lead,Tech Inst,2021-01-19,78.4,6,Excellent workshop
+10488,Member_487,,Member,City College,2022-09-25,67.3,2,Networking was good
+10489,Member_488,Legal,Member,City College,2022-07-18,87.0,2,Well organized
+10490,Member_489,HR,Officer,Tech Inst,2022-10-24,78.9,7,Food was cold
+10491,Member_490,Finance,Member,City College,2021-09-14,46.7,6,Not relevant to me
+10492,Member_491,Finance,Volunteer,Private Univ,2021-05-02,,3,Food was cold
+10493,Member_492,Finance,Officer,Private Univ,2022-12-31,88.5,4,Networking was good
+10494,Member_493,Marketing,Member,State Univ,2021-02-18,56.1,8,Needs more time
+10495,Member_494,Finance,Member,City College,2022-06-29,99.1,2,Loved the speaker
+10496,Member_495,Finance,Member,Private Univ,2021-04-11,98.2,4,Too crowded
+10497,Member_496,Operations,Volunteer,Tech Inst,2021-12-08,96.3,2,Loved the speaker
+10498,Member_497,Operations,Volunteer,Private Univ,2023-05-09,84.9,4,Not relevant to me
+10499,Member_498,,Member,City College,2022-06-20,94.6,4,Great event!
+10500,Member_499,IT,Volunteer,Tech Inst,2023-08-04,75.5,3,Great event!
+10501,Member_500,Finance,Member,City College,2023-07-03,81.4,7,Too crowded
+10502,Member_501,,Officer,City College,2022-01-28,84.0,11,Networking was good
+10503,Member_502,,Member,State Univ,2022-01-27,73.9,4,Excellent workshop
+10504,Member_503,Operations,Member,Private Univ,2022-07-25,49.8,5,Hard to find parking
+10505,Member_504,Finance,Member,Private Univ,2022-12-19,72.8,10,Loved the speaker
+10506,Member_505,HR,Volunteer,State Univ,2022-10-29,74.6,3,Well organized
+10507,Member_506,HR,Member,Tech Inst,2021-08-17,51.2,3,Networking was good
+10508,Member_507,HR,Lead,City College,2021-12-15,47.9,6,Needs more time
+10509,Member_508,,Lead,City College,2022-02-21,74.6,6,Excellent workshop
+10510,Member_509,IT,Member,State Univ,2021-07-13,51.7,7,Needs more time
+10511,Member_510,IT,Member,State Univ,2021-03-27,76.2,8,Not relevant to me
+10512,Member_511,Finance,Lead,City College,2023-07-25,78.9,6,Great event!
+10513,Member_512,,Member,City College,2023-03-03,77.9,5,Loved the speaker
+10514,Member_513,Marketing,Member,City College,2021-08-02,79.2,4,Needs more time
+10515,Member_514,Operations,Member,Private Univ,2022-04-10,115.4,7,Needs more time
+10516,Member_515,Operations,Officer,City College,2023-02-28,62.1,4,Too crowded
+10517,Member_516,Marketing,Officer,State Univ,2022-07-02,82.4,6,Well organized
+10518,Member_517,IT,Member,City College,2022-07-16,78.2,5,Loved the speaker
+10519,Member_518,IT,Member,Tech Inst,2021-06-04,85.7,7,Well organized
+10520,Member_519,Legal,Member,Private Univ,2021-02-14,76.2,8,Great event!
+10521,Member_520,Marketing,Member,State Univ,2022-11-04,,6,Great event!
+10522,Member_521,Finance,Member,City College,2022-10-23,78.6,8,Too crowded
+10523,Member_522,Marketing,Member,State Univ,2023-04-08,73.4,4,Too crowded
+10524,Member_523,,Member,City College,2022-03-23,86.0,8,Not relevant to me
+10525,Member_524,IT,Officer,City College,2021-06-04,52.7,2,Great event!
+10526,Member_525,IT,Member,Tech Inst,2021-07-27,69.0,4,Excellent workshop
+10527,Member_526,Operations,Member,Private Univ,2022-01-20,90.6,4,Networking was good
+10528,Member_527,Marketing,Member,City College,2021-12-14,58.9,1,Not relevant to me
+10529,Member_528,Operations,Member,Private Univ,2022-05-26,74.5,3,Food was cold
+10530,Member_529,Operations,Member,Tech Inst,2022-01-09,78.7,3,Great event!
+10531,Member_530,Legal,Member,City College,2023-06-16,60.2,1,Food was cold
+10532,Member_531,Finance,Member,Tech Inst,2023-05-16,76.3,5,Needs more time
+10533,Member_532,IT,Officer,State Univ,2022-01-21,38.1,3,Needs more time
+10534,Member_533,Finance,Member,State Univ,2023-04-07,90.5,3,Excellent workshop
+10535,Member_534,Legal,Member,Tech Inst,2021-04-23,,4,Loved the speaker
+10536,Member_535,Legal,Volunteer,Tech Inst,2023-03-20,80.4,5,Hard to find parking
+10537,Member_536,Legal,Member,Private Univ,2022-08-16,79.2,9,Well organized
+10538,Member_537,Finance,Officer,City College,2021-08-08,96.7,5,Excellent workshop
+10539,Member_538,Operations,Member,City College,2023-02-08,62.9,2,Loved the speaker
+10540,Member_539,Marketing,Member,Private Univ,2023-01-02,500.0,4,Needs more time
+10541,Member_540,HR,Member,Private Univ,2021-11-15,58.2,8,Networking was good
+10542,Member_541,HR,Member,Tech Inst,2022-02-23,71.1,5,Food was cold
+10543,Member_542,Marketing,Volunteer,Private Univ,2022-02-22,77.1,6,Excellent workshop
+10544,Member_543,HR,Member,Tech Inst,2022-04-03,71.4,5,Needs more time
+10545,Member_544,IT,Volunteer,State Univ,2021-06-21,89.1,5,Not relevant to me
+10546,Member_545,IT,Officer,Private Univ,2022-10-19,61.8,4,Needs more time
+10547,Member_546,Marketing,Lead,Tech Inst,2023-08-21,66.2,2,Great event!
+10548,Member_547,Finance,Member,State Univ,2021-02-19,59.3,9,Loved the speaker
+10549,Member_548,Operations,Member,Tech Inst,2022-05-03,64.5,3,Needs more time
+10550,Member_549,HR,Member,Tech Inst,2022-07-27,79.6,1,Not relevant to me
+10551,Member_550,,Volunteer,Tech Inst,2023-02-28,78.8,3,Needs more time
+10552,Member_551,Finance,Member,Private Univ,2022-02-14,75.8,5,Hard to find parking
+10553,Member_552,,Member,State Univ,2022-11-29,95.2,5,Needs more time
+10554,Member_553,Marketing,Lead,City College,2023-07-30,78.4,9,Not relevant to me
+10555,Member_554,Finance,Member,Tech Inst,2021-09-19,57.5,6,Too crowded
+10556,Member_555,Legal,Member,City College,2023-02-23,41.5,4,Not relevant to me
+10557,Member_556,Marketing,Lead,Tech Inst,2021-09-20,81.3,3,Well organized
+10558,Member_557,Legal,Member,Tech Inst,2022-12-23,81.0,9,Not relevant to me
+10559,Member_558,IT,Member,Private Univ,2022-12-04,83.5,7,Networking was good
+10560,Member_559,Legal,Volunteer,Private Univ,2022-05-09,76.7,5,Needs more time
+10561,Member_560,Finance,Officer,Private Univ,2021-02-28,70.3,4,Great event!
+10562,Member_561,Legal,Member,State Univ,2023-08-03,47.3,6,Not relevant to me
+10563,Member_562,Marketing,Member,Tech Inst,2023-07-15,31.4,6,Loved the speaker
+10564,Member_563,Marketing,Member,Tech Inst,2022-12-03,60.7,3,Great event!
+10565,Member_564,Finance,Member,Private Univ,2022-07-16,69.6,7,Too crowded
+10566,Member_565,IT,Volunteer,State Univ,2022-05-29,109.2,4,Food was cold
+10567,Member_566,IT,Member,Private Univ,2021-06-21,72.0,4,Networking was good
+10568,Member_567,IT,Officer,Tech Inst,2021-10-28,70.9,7,Excellent workshop
+10569,Member_568,HR,Member,Tech Inst,2023-03-31,77.6,11,Not relevant to me
+10570,Member_569,Legal,Member,Tech Inst,2023-02-25,65.2,8,Not relevant to me
+10571,Member_570,HR,Member,Private Univ,2022-10-10,80.2,10,Networking was good
+10572,Member_571,,Volunteer,City College,2022-06-06,54.5,9,Well organized
+10573,Member_572,Operations,Member,Private Univ,2022-02-20,95.6,6,Not relevant to me
+10574,Member_573,Marketing,Volunteer,Tech Inst,2022-11-26,56.8,4,Food was cold
+10575,Member_574,Operations,Volunteer,City College,2022-07-24,80.6,5,Loved the speaker
+10576,Member_575,,Member,Tech Inst,2022-03-01,88.1,3,Not relevant to me
+10577,Member_576,,Volunteer,Tech Inst,2022-09-25,92.7,7,Hard to find parking
+10578,Member_577,Marketing,Member,Private Univ,2022-04-10,71.0,5,Networking was good
+10579,Member_578,,Member,Private Univ,2023-09-05,80.1,1,Needs more time
+10580,Member_579,Marketing,Member,State Univ,2022-02-16,99.5,3,Not relevant to me
+10581,Member_580,IT,Member,Private Univ,2022-10-15,65.6,4,Great event!
+10582,Member_581,IT,Member,State Univ,2021-06-14,58.0,2,Not relevant to me
+10583,Member_582,Finance,Officer,City College,2021-07-10,50.2,4,Great event!
+10584,Member_583,Operations,Member,Private Univ,2022-09-20,93.2,5,Food was cold
+10585,Member_584,Legal,Officer,Private Univ,2022-06-27,94.0,3,Well organized
+10586,Member_585,Operations,Member,State Univ,2022-01-11,83.0,7,Not relevant to me
+10587,Member_586,IT,Lead,City College,2021-02-02,81.2,4,Well organized
+10588,Member_587,Operations,Member,City College,2022-06-07,75.0,8,Well organized
+10589,Member_588,,Member,City College,2022-06-25,75.6,6,Excellent workshop
+10590,Member_589,Operations,Officer,State Univ,2023-04-25,95.8,5,Not relevant to me
+10591,Member_590,Marketing,Officer,State Univ,2021-12-14,92.5,6,Great event!
+10592,Member_591,IT,Lead,State Univ,2023-03-25,90.6,3,Networking was good
+10593,Member_592,,Member,Tech Inst,2023-03-17,80.5,4,Not relevant to me
+10594,Member_593,Marketing,Member,City College,2021-11-08,85.2,7,Not relevant to me
+10595,Member_594,Operations,Member,State Univ,2023-04-28,74.8,7,Excellent workshop
+10596,Member_595,,Member,Private Univ,2021-12-10,60.0,6,Food was cold
+10597,Member_596,IT,Member,State Univ,2022-10-20,78.1,5,Great event!
+10598,Member_597,Legal,Lead,Private Univ,2023-08-18,68.0,5,Not relevant to me
+10599,Member_598,IT,Volunteer,City College,2021-03-21,109.1,5,Too crowded
+10600,Member_599,Finance,Member,State Univ,2022-09-14,74.7,5,Needs more time
+10601,Member_600,IT,Volunteer,State Univ,2023-06-12,83.6,3,Needs more time
+10602,Member_601,Finance,Member,Tech Inst,2021-05-21,92.7,3,Excellent workshop
+10603,Member_602,Finance,Member,State Univ,2022-02-14,48.7,4,Loved the speaker
+10604,Member_603,Legal,Member,Tech Inst,2023-05-16,61.4,8,Loved the speaker
+10605,Member_604,Legal,Member,City College,2023-02-03,76.0,2,Food was cold
+10606,Member_605,Marketing,Member,State Univ,2022-01-14,101.8,9,Networking was good
+10607,Member_606,HR,Member,City College,2021-08-19,55.6,9,Too crowded
+10608,Member_607,IT,Member,Tech Inst,2022-08-24,90.3,4,Hard to find parking
+10609,Member_608,IT,Lead,State Univ,2023-06-11,94.7,5,Food was cold
+10610,Member_609,Marketing,Lead,State Univ,2022-11-22,39.8,5,Hard to find parking
+10611,Member_610,HR,Member,Tech Inst,2022-01-06,78.1,6,Networking was good
+10612,Member_611,IT,Member,City College,2021-08-13,60.2,7,Well organized
+10613,Member_612,Marketing,Lead,Private Univ,2022-12-10,,8,Great event!
+10614,Member_613,IT,Lead,City College,2021-08-17,78.6,5,Networking was good
+10615,Member_614,Finance,Member,Private Univ,2021-09-16,80.6,0,Excellent workshop
+10616,Member_615,Operations,Member,Private Univ,2021-10-03,66.9,7,Loved the speaker
+10617,Member_616,Marketing,Member,Tech Inst,2021-03-10,75.0,7,Not relevant to me
+10618,Member_617,HR,Lead,State Univ,2021-05-22,70.9,6,Not relevant to me
+10619,Member_618,Marketing,Officer,Private Univ,2023-06-13,54.5,5,Too crowded
+10620,Member_619,Marketing,Member,State Univ,2021-03-09,101.0,2,Networking was good
+10621,Member_620,HR,Officer,State Univ,2022-04-04,81.6,8,Well organized
+10622,Member_621,Marketing,Member,Tech Inst,2022-10-20,72.4,3,Loved the speaker
+10623,Member_622,,Officer,Private Univ,2021-04-13,71.6,3,Not relevant to me
+10624,Member_623,HR,Officer,State Univ,2022-12-27,77.1,5,Networking was good
+10625,Member_624,IT,Member,Tech Inst,2023-05-13,65.6,8,Networking was good
+10626,Member_625,Finance,Member,State Univ,2022-03-02,79.1,6,Networking was good
+10627,Member_626,IT,Lead,State Univ,2022-04-24,85.4,3,Hard to find parking
+10628,Member_627,Operations,Lead,City College,2021-03-21,65.8,10,Well organized
+10629,Member_628,Finance,Lead,Private Univ,2022-09-30,91.2,5,Not relevant to me
+10630,Member_629,Operations,Member,State Univ,2021-03-28,,2,Excellent workshop
+10631,Member_630,Marketing,Member,City College,2022-08-17,75.6,3,Food was cold
+10632,Member_631,HR,Member,State Univ,2021-09-02,79.0,5,Networking was good
+10633,Member_632,Marketing,Member,City College,2022-10-28,83.0,4,Loved the speaker
+10634,Member_633,Operations,Member,State Univ,2022-04-14,75.9,4,Too crowded
+10635,Member_634,Finance,Lead,City College,2023-03-16,66.7,2,Loved the speaker
+10636,Member_635,Legal,Member,Tech Inst,2023-04-11,48.3,5,Networking was good
+10637,Member_636,HR,Member,City College,2021-01-08,71.6,5,Great event!
+10638,Member_637,HR,Member,Tech Inst,2021-12-29,68.3,7,Hard to find parking
+10639,Member_638,Marketing,Member,Tech Inst,2021-11-20,79.1,7,Excellent workshop
+10640,Member_639,Operations,Member,City College,2021-09-04,63.6,6,Not relevant to me
+10641,Member_640,Finance,Volunteer,Private Univ,2021-05-16,84.2,4,Great event!
+10642,Member_641,HR,Member,Tech Inst,2021-07-08,,5,Well organized
+10643,Member_642,HR,Officer,Tech Inst,2022-08-16,64.4,7,Great event!
+10644,Member_643,Legal,Member,City College,2022-09-14,75.6,7,Excellent workshop
+10645,Member_644,Legal,Lead,Private Univ,2023-02-28,54.8,6,Loved the speaker
+10646,Member_645,HR,Member,State Univ,2022-02-25,71.9,4,Food was cold
+10647,Member_646,Finance,Member,City College,2023-07-21,109.0,1,Excellent workshop
+10648,Member_647,IT,Volunteer,Private Univ,2022-07-31,65.8,6,Well organized
+10649,Member_648,Legal,Officer,City College,2022-08-16,61.7,7,Not relevant to me
+10650,Member_649,,Officer,City College,2022-11-05,56.6,6,Loved the speaker
+10651,Member_650,Legal,Member,City College,2021-01-14,88.2,4,Needs more time
+10652,Member_651,Operations,Member,Private Univ,2021-09-11,88.1,6,Not relevant to me
+10653,Member_652,,Member,City College,2023-04-01,76.5,4,Well organized
+10654,Member_653,IT,Member,Tech Inst,2022-01-22,80.7,6,Networking was good
+10655,Member_654,Finance,Member,State Univ,2021-06-28,93.8,6,Hard to find parking
+10656,Member_655,HR,Member,Tech Inst,2023-09-04,100.0,7,Hard to find parking
+10657,Member_656,HR,Member,State Univ,2023-04-17,36.9,3,Loved the speaker
+10658,Member_657,IT,Officer,Private Univ,2022-09-30,24.5,5,Loved the speaker
+10659,Member_658,Operations,Lead,State Univ,2021-12-04,82.7,4,Hard to find parking
+10660,Member_659,,Member,Private Univ,2021-05-12,90.6,4,Well organized
+10661,Member_660,,Member,City College,2021-09-25,115.0,5,Well organized
+10662,Member_661,Legal,Member,City College,2022-01-11,82.8,5,Food was cold
+10663,Member_662,Operations,Member,Tech Inst,2021-10-25,64.0,4,Great event!
+10664,Member_663,Legal,Lead,City College,2021-09-03,44.2,3,Hard to find parking
+10665,Member_664,Legal,Member,Tech Inst,2022-09-18,,6,Great event!
+10666,Member_665,Finance,Member,Tech Inst,2021-01-15,83.4,5,Networking was good
+10667,Member_666,Legal,Member,Private Univ,2022-05-27,82.2,4,Networking was good
+10668,Member_667,Legal,Volunteer,State Univ,2021-08-25,59.8,4,Networking was good
+10669,Member_668,Operations,Volunteer,City College,2023-02-28,92.5,4,Great event!
+10670,Member_669,Operations,Member,Private Univ,2021-01-21,71.2,5,Too crowded
+10671,Member_670,IT,Member,State Univ,2022-11-08,75.1,5,Well organized
+10672,Member_671,HR,Member,City College,2021-12-09,86.4,3,Networking was good
+10673,Member_672,Legal,Member,City College,2023-07-31,103.7,6,Hard to find parking
+10674,Member_673,Legal,Member,Private Univ,2023-01-19,62.4,5,Needs more time
+10675,Member_674,Finance,Officer,Private Univ,2022-06-07,95.9,8,Hard to find parking
+10676,Member_675,Finance,Member,Tech Inst,2021-08-02,61.4,1,Needs more time
+10677,Member_676,Operations,Officer,Private Univ,2022-11-20,72.4,7,Hard to find parking
+10678,Member_677,HR,Member,City College,2021-06-05,82.1,6,Networking was good
+10679,Member_678,Finance,Member,Private Univ,2021-09-27,78.4,9,Too crowded
+10680,Member_679,IT,Lead,Tech Inst,2021-06-15,74.7,9,Not relevant to me
+10681,Member_680,Marketing,Member,City College,2022-08-13,,4,Great event!
+10682,Member_681,IT,Member,Tech Inst,2022-10-20,80.3,0,Excellent workshop
+10683,Member_682,Operations,Officer,Private Univ,2021-03-01,45.6,6,Networking was good
+10684,Member_683,Operations,Officer,City College,2023-04-15,66.7,4,Food was cold
+10685,Member_684,Finance,Member,Tech Inst,2021-11-07,83.4,4,Well organized
+10686,Member_685,IT,Member,Tech Inst,2021-09-25,36.6,8,Needs more time
+10687,Member_686,Finance,Member,State Univ,2023-04-28,93.6,4,Too crowded
+10688,Member_687,HR,Member,City College,2023-04-18,68.8,3,Excellent workshop
+10689,Member_688,Legal,Volunteer,Private Univ,2021-12-08,83.8,5,Food was cold
+10690,Member_689,Legal,Member,Tech Inst,2023-01-07,83.0,6,Loved the speaker
+10691,Member_690,,Officer,State Univ,2022-09-16,73.0,2,Great event!
+10692,Member_691,Legal,Member,State Univ,2021-12-14,62.6,8,Needs more time
+10693,Member_692,Finance,Member,Tech Inst,2021-03-08,,3,Networking was good
+10694,Member_693,Marketing,Member,Private Univ,2021-05-01,75.3,4,Well organized
+10695,Member_694,Marketing,Member,Private Univ,2022-10-22,97.0,3,Excellent workshop
+10696,Member_695,Marketing,Lead,City College,2021-01-22,95.2,2,Excellent workshop
+10697,Member_696,Operations,Member,Tech Inst,2021-07-30,54.2,4,Networking was good
+10698,Member_697,IT,Officer,Private Univ,2023-04-14,84.7,6,Hard to find parking
+10699,Member_698,Finance,Lead,State Univ,2022-01-12,77.5,2,Hard to find parking
+10700,Member_699,IT,Lead,Private Univ,2021-11-10,43.0,5,Networking was good
+10701,Member_700,,Member,City College,2021-06-30,80.5,4,Food was cold
+10702,Member_701,Operations,Volunteer,Tech Inst,2023-09-14,76.3,4,Excellent workshop
+10703,Member_702,HR,Member,City College,2022-02-12,68.4,4,Hard to find parking
+10704,Member_703,Finance,Member,City College,2021-05-12,,8,Needs more time
+10705,Member_704,,Member,Private Univ,2021-07-04,67.9,8,Hard to find parking
+10706,Member_705,Operations,Member,Private Univ,2022-06-22,71.7,5,Loved the speaker
+10707,Member_706,Operations,Volunteer,Private Univ,2021-11-26,73.7,6,Great event!
+10708,Member_707,Finance,Member,City College,2021-06-12,87.0,5,Networking was good
+10709,Member_708,HR,Officer,City College,2022-01-24,47.4,3,Great event!
+10710,Member_709,Legal,Member,Tech Inst,2022-03-04,71.2,3,Excellent workshop
+10711,Member_710,Finance,Member,Tech Inst,2023-01-31,72.0,8,Not relevant to me
+10712,Member_711,Finance,Volunteer,Private Univ,2021-04-18,63.5,2,Great event!
+10713,Member_712,Operations,Lead,Tech Inst,2021-10-07,74.7,7,Well organized
+10714,Member_713,Legal,Member,Private Univ,2022-11-29,,11,Well organized
+10715,Member_714,Operations,Member,Tech Inst,2021-11-03,80.6,4,Not relevant to me
+10716,Member_715,Finance,Member,City College,2023-03-31,88.2,4,Needs more time
+10717,Member_716,,Member,Private Univ,2022-06-05,90.2,4,Loved the speaker
+10718,Member_717,Marketing,Officer,State Univ,2023-08-20,87.4,1,Well organized
+10719,Member_718,Operations,Volunteer,City College,2021-03-14,84.5,1,Food was cold
+10720,Member_719,IT,Member,State Univ,2022-03-03,74.1,7,Great event!
+10721,Member_720,Marketing,Member,State Univ,2023-08-20,86.3,4,Too crowded
+10722,Member_721,Operations,Member,Tech Inst,2022-04-08,69.4,10,Food was cold
+10723,Member_722,Operations,Member,State Univ,2022-04-24,80.5,5,Loved the speaker
+10724,Member_723,Legal,Member,City College,2021-02-09,69.3,3,Too crowded
+10725,Member_724,IT,Member,Tech Inst,2023-01-06,56.6,4,Food was cold
+10726,Member_725,Marketing,Lead,City College,2022-02-13,87.4,7,Too crowded
+10727,Member_726,,Member,City College,2022-11-17,71.7,4,Excellent workshop
+10728,Member_727,Marketing,Member,Tech Inst,2021-11-30,82.7,5,Excellent workshop
+10729,Member_728,HR,Officer,Private Univ,2021-03-04,102.4,5,Hard to find parking
+10730,Member_729,Marketing,Member,State Univ,2022-10-12,56.8,3,Hard to find parking
+10731,Member_730,Finance,Lead,City College,2023-05-25,69.3,7,Well organized
+10732,Member_731,Finance,Member,State Univ,2021-07-12,79.4,6,Needs more time
+10733,Member_732,HR,Volunteer,Private Univ,2022-05-22,67.1,3,Too crowded
+10734,Member_733,Finance,Officer,State Univ,2022-01-09,79.3,6,Not relevant to me
+10735,Member_734,Finance,Member,City College,2023-07-09,75.3,11,Food was cold
+10736,Member_735,IT,Officer,City College,2023-04-13,53.3,7,Hard to find parking
+10737,Member_736,Operations,Volunteer,State Univ,2023-08-21,89.8,5,Food was cold
+10738,Member_737,Marketing,Member,Tech Inst,2021-10-25,65.7,2,Excellent workshop
+10739,Member_738,Marketing,Member,City College,2022-05-16,90.1,2,Great event!
+10740,Member_739,HR,Member,Tech Inst,2023-05-07,83.5,3,Needs more time
+10741,Member_740,Operations,Member,Tech Inst,2021-02-04,109.8,6,Networking was good
+10742,Member_741,HR,Member,City College,2022-07-16,66.1,4,Great event!
+10743,Member_742,IT,Member,City College,2023-05-30,,6,Needs more time
+10744,Member_743,Operations,Member,Tech Inst,2022-07-21,67.2,4,Too crowded
+10745,Member_744,Finance,Member,Tech Inst,2023-08-10,79.2,2,Needs more time
+10746,Member_745,HR,Lead,State Univ,2022-10-18,,7,Needs more time
+10747,Member_746,IT,Member,City College,2022-05-14,60.5,9,Too crowded
+10748,Member_747,Finance,Volunteer,City College,2023-05-27,83.5,2,Not relevant to me
+10749,Member_748,HR,Officer,City College,2021-07-06,81.1,4,Needs more time
+10750,Member_749,Finance,Member,State Univ,2021-07-18,101.2,4,Too crowded
+10751,Member_750,Operations,Member,Private Univ,2023-01-25,97.8,8,Too crowded
+10752,Member_751,HR,Member,Tech Inst,2021-12-06,81.1,4,Hard to find parking
+10753,Member_752,Marketing,Lead,Private Univ,2021-06-19,103.7,5,Not relevant to me
+10754,Member_753,HR,Member,City College,2021-11-29,80.7,8,Loved the speaker
+10755,Member_754,Legal,Member,City College,2021-10-09,78.1,5,Too crowded
+10756,Member_755,HR,Lead,City College,2021-06-07,80.5,5,Hard to find parking
+10757,Member_756,Operations,Member,Private Univ,2023-04-04,69.9,3,Needs more time
+10758,Member_757,Marketing,Volunteer,City College,2022-10-15,78.0,1,Excellent workshop
+10759,Member_758,IT,Member,State Univ,2022-11-07,74.8,3,Loved the speaker
+10760,Member_759,Legal,Member,Private Univ,2022-10-26,84.6,3,Food was cold
+10761,Member_760,Operations,Member,Private Univ,2021-12-03,105.7,7,Great event!
+10762,Member_761,Finance,Officer,Private Univ,2022-10-01,87.2,7,Great event!
+10763,Member_762,Legal,Volunteer,Tech Inst,2023-09-19,95.9,3,Loved the speaker
+10764,Member_763,,Member,Private Univ,2022-03-14,49.9,5,Loved the speaker
+10765,Member_764,HR,Lead,State Univ,2021-09-04,,4,Well organized
+10766,Member_765,IT,Officer,Private Univ,2022-01-06,64.5,9,Excellent workshop
+10767,Member_766,HR,Officer,Tech Inst,2021-09-14,94.0,0,Well organized
+10768,Member_767,Operations,Member,City College,2023-06-06,76.8,0,Well organized
+10769,Member_768,Finance,Member,Private Univ,2021-05-02,62.3,6,Networking was good
+10770,Member_769,Finance,Member,Private Univ,2021-09-12,71.9,2,Needs more time
+10771,Member_770,IT,Member,Private Univ,2022-02-26,73.7,2,Networking was good
+10772,Member_771,IT,Member,Private Univ,2023-01-06,88.6,2,Hard to find parking
+10773,Member_772,IT,Lead,Private Univ,2021-12-31,83.6,5,Excellent workshop
+10774,Member_773,Legal,Lead,City College,2022-11-10,55.6,7,Loved the speaker
+10775,Member_774,,Member,Private Univ,2021-07-26,,5,Networking was good
+10776,Member_775,IT,Lead,Tech Inst,2022-09-13,112.3,6,Well organized
+10777,Member_776,IT,Member,Tech Inst,2023-03-26,69.8,6,Well organized
+10778,Member_777,Marketing,Volunteer,City College,2022-12-17,91.3,4,Well organized
+10779,Member_778,IT,Member,State Univ,2023-07-24,75.3,4,Loved the speaker
+10780,Member_779,Legal,Lead,Tech Inst,2023-07-20,68.0,4,Hard to find parking
+10781,Member_780,HR,Lead,City College,2021-09-12,69.6,10,Hard to find parking
+10782,Member_781,Operations,Member,Tech Inst,2021-08-01,83.1,2,Needs more time
+10783,Member_782,Legal,Member,City College,2023-04-20,82.4,3,Needs more time
+10784,Member_783,Legal,Lead,State Univ,2021-10-07,75.8,6,Networking was good
+10785,Member_784,IT,Member,State Univ,2023-04-16,77.8,7,Hard to find parking
+10786,Member_785,Finance,Member,Private Univ,2021-05-17,77.2,3,Excellent workshop
+10787,Member_786,Operations,Member,Private Univ,2023-07-24,101.8,3,Not relevant to me
+10788,Member_787,HR,Member,State Univ,2021-05-03,54.0,3,Food was cold
+10789,Member_788,Legal,Member,Private Univ,2021-10-19,56.0,3,Needs more time
+10790,Member_789,Marketing,Officer,State Univ,2021-03-22,77.5,2,Not relevant to me
+10791,Member_790,,Member,City College,2023-01-22,74.7,2,Networking was good
+10792,Member_791,Marketing,Officer,City College,2021-06-04,98.3,10,Networking was good
+10793,Member_792,Finance,Volunteer,City College,2022-08-04,77.9,3,Needs more time
+10794,Member_793,IT,Lead,Private Univ,2023-03-16,63.0,6,Networking was good
+10795,Member_794,Marketing,Member,Private Univ,2022-06-01,55.0,2,Networking was good
+10796,Member_795,Legal,Member,Tech Inst,2022-02-18,90.2,7,Loved the speaker
+10797,Member_796,Finance,Member,State Univ,2021-02-02,101.9,5,Needs more time
+10798,Member_797,IT,Member,Private Univ,2021-10-25,57.6,8,Well organized
+10799,Member_798,,Member,City College,2021-04-05,,4,Hard to find parking
+10800,Member_799,IT,Member,City College,2023-02-16,59.3,7,Networking was good
+10801,Member_800,Operations,Member,State Univ,2022-12-25,100.2,3,Networking was good
+10802,Member_801,,Member,Private Univ,2021-09-02,71.1,2,Excellent workshop
+10803,Member_802,IT,Officer,Private Univ,2022-03-30,78.0,5,Well organized
+10804,Member_803,,Member,Tech Inst,2021-04-25,84.8,3,Too crowded
+10805,Member_804,Legal,Member,State Univ,2022-09-30,62.8,5,Needs more time
+10806,Member_805,Legal,Member,State Univ,2023-07-24,66.2,5,Excellent workshop
+10807,Member_806,Marketing,Member,Private Univ,2021-12-12,69.5,5,Food was cold
+10808,Member_807,Marketing,Member,State Univ,2023-04-14,,7,Networking was good
+10809,Member_808,Legal,Officer,Private Univ,2023-09-12,96.6,8,Networking was good
+10810,Member_809,Legal,Member,Private Univ,2022-09-11,83.2,4,Not relevant to me
+10811,Member_810,Marketing,Member,City College,2023-06-07,75.5,3,Hard to find parking
+10812,Member_811,Finance,Volunteer,State Univ,2022-06-08,67.7,6,Hard to find parking
+10813,Member_812,HR,Member,Tech Inst,2022-03-28,96.4,10,Too crowded
+10814,Member_813,Legal,Lead,Private Univ,2021-10-10,85.8,5,Networking was good
+10815,Member_814,Legal,Member,State Univ,2023-09-03,76.6,5,Well organized
+10816,Member_815,Finance,Volunteer,City College,2023-05-20,57.4,5,Needs more time
+10817,Member_816,IT,Member,Private Univ,2021-04-05,93.1,3,Too crowded
+10818,Member_817,,Officer,City College,2022-10-31,102.5,10,Too crowded
+10819,Member_818,Legal,Member,City College,2021-03-29,81.6,6,Food was cold
+10820,Member_819,HR,Lead,City College,2021-08-25,73.0,5,Needs more time
+10821,Member_820,Finance,Member,Private Univ,2021-10-12,79.6,5,Food was cold
+10822,Member_821,Finance,Volunteer,Private Univ,2023-05-12,74.1,4,Too crowded
+10823,Member_822,Finance,Member,Tech Inst,2021-09-16,95.9,6,Hard to find parking
+10824,Member_823,Legal,Lead,Private Univ,2022-05-30,79.5,4,Networking was good
+10825,Member_824,Operations,Officer,State Univ,2023-02-23,70.3,5,Not relevant to me
+10826,Member_825,HR,Officer,Private Univ,2022-11-08,80.5,1,Well organized
+10827,Member_826,HR,Member,Private Univ,2022-09-16,99.6,2,Well organized
+10828,Member_827,Finance,Member,Tech Inst,2021-05-01,76.2,4,Not relevant to me
+10829,Member_828,HR,Member,City College,2022-09-17,67.8,3,Food was cold
+10830,Member_829,,Member,City College,2021-12-24,59.0,6,Not relevant to me
+10831,Member_830,Marketing,Member,Private Univ,2023-04-06,58.3,9,Not relevant to me
+10832,Member_831,Finance,Member,Tech Inst,2021-05-06,73.2,6,Hard to find parking
+10833,Member_832,Marketing,Lead,State Univ,2022-01-03,77.6,6,Hard to find parking
+10834,Member_833,Finance,Member,Private Univ,2021-03-01,70.5,5,Too crowded
+10835,Member_834,HR,Member,Tech Inst,2021-08-09,90.7,2,Needs more time
+10836,Member_835,IT,Volunteer,Tech Inst,2023-06-04,74.2,9,Food was cold
+10837,Member_836,Finance,Member,City College,2022-11-26,73.9,8,Hard to find parking
+10838,Member_837,Finance,Member,Private Univ,2022-05-27,97.4,7,Networking was good
+10839,Member_838,IT,Officer,City College,2021-04-23,64.7,4,Great event!
+10840,Member_839,Marketing,Member,Tech Inst,2022-12-08,59.7,5,Not relevant to me
+10841,Member_840,Marketing,Member,City College,2023-06-07,75.0,3,Excellent workshop
+10842,Member_841,Operations,Member,Tech Inst,2021-07-02,78.6,4,Food was cold
+10843,Member_842,IT,Volunteer,Private Univ,2023-05-17,85.1,4,Loved the speaker
+10844,Member_843,Operations,Officer,Private Univ,2023-01-08,57.7,5,Excellent workshop
+10845,Member_844,,Member,Tech Inst,2023-02-23,79.7,6,Hard to find parking
+10846,Member_845,,Officer,City College,2022-05-22,52.9,3,Too crowded
+10847,Member_846,Marketing,Member,State Univ,2022-09-30,83.3,5,Hard to find parking
+10848,Member_847,,Member,Tech Inst,2022-04-17,109.7,8,Needs more time
+10849,Member_848,Legal,Volunteer,Private Univ,2021-11-08,100.7,7,Hard to find parking
+10850,Member_849,HR,Officer,Tech Inst,2022-01-16,91.4,3,Networking was good
+10851,Member_850,Operations,Member,Tech Inst,2022-03-31,78.5,6,Great event!
+10852,Member_851,Operations,Lead,City College,2023-08-05,51.6,3,Food was cold
+10853,Member_852,,Member,City College,2021-10-31,52.9,3,Well organized
+10854,Member_853,,Officer,Private Univ,2023-01-25,71.2,2,Networking was good
+10855,Member_854,,Member,Private Univ,2023-07-07,64.9,6,Loved the speaker
+10856,Member_855,Operations,Officer,State Univ,2022-04-04,69.3,8,Networking was good
+10857,Member_856,Operations,Member,Tech Inst,2022-09-05,76.7,4,Networking was good
+10858,Member_857,Legal,Member,Tech Inst,2021-06-18,55.4,9,Hard to find parking
+10859,Member_858,Legal,Officer,City College,2023-06-22,63.2,8,Well organized
+10860,Member_859,HR,Member,Tech Inst,2022-09-29,59.5,6,Not relevant to me
+10861,Member_860,Operations,Volunteer,State Univ,2022-05-02,86.8,3,Hard to find parking
+10862,Member_861,Finance,Member,Private Univ,2021-08-23,92.9,9,Hard to find parking
+10863,Member_862,Marketing,Member,State Univ,2021-04-26,61.6,3,Excellent workshop
+10864,Member_863,IT,Member,State Univ,2022-04-25,58.4,9,Networking was good
+10865,Member_864,Marketing,Member,City College,2021-02-05,73.3,1,Not relevant to me
+10866,Member_865,Marketing,Member,State Univ,2023-05-12,76.7,4,Great event!
+10867,Member_866,IT,Member,State Univ,2022-08-22,68.0,5,Networking was good
+10868,Member_867,Operations,Lead,Private Univ,2022-05-10,82.2,6,Loved the speaker
+10869,Member_868,Operations,Member,City College,2022-01-31,106.0,6,Well organized
+10870,Member_869,,Member,Private Univ,2022-07-14,,5,Well organized
+10871,Member_870,Marketing,Member,Private Univ,2023-07-13,77.1,5,Needs more time
+10872,Member_871,Legal,Member,City College,2023-01-11,60.8,5,Excellent workshop
+10873,Member_872,Legal,Member,Tech Inst,2022-09-19,78.4,5,Excellent workshop
+10874,Member_873,IT,Member,Tech Inst,2023-01-09,69.5,4,Too crowded
+10875,Member_874,,Member,State Univ,2023-02-28,84.7,5,Networking was good
+10876,Member_875,,Lead,State Univ,2022-08-18,55.1,3,Needs more time
+10877,Member_876,Legal,Volunteer,State Univ,2023-01-08,78.4,6,Great event!
+10878,Member_877,HR,Volunteer,Tech Inst,2023-07-22,49.1,5,Excellent workshop
+10879,Member_878,Marketing,Member,State Univ,2022-07-31,78.8,6,Networking was good
+10880,Member_879,IT,Member,Tech Inst,2021-09-11,,2,Needs more time
+10881,Member_880,Finance,Officer,State Univ,2022-02-19,93.7,6,Loved the speaker
+10882,Member_881,IT,Member,City College,2021-03-14,,3,Networking was good
+10883,Member_882,Marketing,Member,State Univ,2022-04-23,91.3,10,Excellent workshop
+10884,Member_883,Legal,Member,Private Univ,2022-05-09,63.2,6,Too crowded
+10885,Member_884,Finance,Member,Private Univ,2021-02-26,83.6,1,Well organized
+10886,Member_885,,Member,City College,2021-09-24,91.9,8,Too crowded
+10887,Member_886,HR,Member,Tech Inst,2021-12-26,87.6,5,Food was cold
+10888,Member_887,Finance,Officer,Private Univ,2021-04-24,79.5,9,Excellent workshop
+10889,Member_888,Legal,Officer,Private Univ,2021-05-14,64.1,8,Great event!
+10890,Member_889,,Member,City College,2023-09-11,99.5,4,Not relevant to me
+10891,Member_890,Marketing,Lead,Tech Inst,2021-07-30,73.4,7,Food was cold
+10892,Member_891,HR,Member,State Univ,2021-06-22,82.2,7,Not relevant to me
+10893,Member_892,Finance,Member,Private Univ,2021-06-11,78.6,3,Hard to find parking
+10894,Member_893,Legal,Lead,City College,2021-08-31,74.4,5,Needs more time
+10895,Member_894,IT,Member,City College,2022-10-18,57.9,2,Needs more time
+10896,Member_895,IT,Member,State Univ,2023-08-30,101.4,5,Excellent workshop
+10897,Member_896,HR,Member,State Univ,2023-02-07,100.2,6,Loved the speaker
+10898,Member_897,Marketing,Member,City College,2023-08-10,64.9,6,Not relevant to me
+10899,Member_898,Operations,Lead,Private Univ,2022-10-04,75.9,6,Food was cold
+10900,Member_899,Marketing,Member,Tech Inst,2021-06-27,78.3,6,Well organized
+10901,Member_900,Legal,Member,City College,2022-03-23,90.1,8,Loved the speaker
+10902,Member_901,IT,Member,Private Univ,2021-08-14,500.0,4,Excellent workshop
+10903,Member_902,Legal,Officer,City College,2021-04-23,80.6,0,Not relevant to me
+10904,Member_903,Operations,Member,Private Univ,2023-03-01,87.3,5,Excellent workshop
+10905,Member_904,,Member,Tech Inst,2022-08-09,93.7,5,Great event!
+10906,Member_905,IT,Volunteer,State Univ,2023-01-05,67.3,2,Excellent workshop
+10907,Member_906,HR,Member,Private Univ,2022-04-13,99.8,4,Networking was good
+10908,Member_907,,Member,City College,2022-05-29,54.8,7,Loved the speaker
+10909,Member_908,IT,Officer,Private Univ,2021-09-12,97.3,10,Loved the speaker
+10910,Member_909,IT,Member,City College,2021-03-08,,7,Loved the speaker
+10911,Member_910,Operations,Member,Tech Inst,2022-08-27,67.5,4,Loved the speaker
+10912,Member_911,HR,Member,City College,2022-12-23,74.4,3,Networking was good
+10913,Member_912,Operations,Member,Private Univ,2022-04-08,81.4,4,Great event!
+10914,Member_913,HR,Member,Tech Inst,2023-05-26,96.2,8,Excellent workshop
+10915,Member_914,Operations,Member,State Univ,2022-07-13,500.0,4,Excellent workshop
+10916,Member_915,Legal,Member,State Univ,2022-05-08,58.5,6,Loved the speaker
+10917,Member_916,Finance,Member,State Univ,2022-12-25,84.3,5,Not relevant to me
+10918,Member_917,Finance,Lead,State Univ,2023-05-10,,3,Well organized
+10919,Member_918,Operations,Member,Private Univ,2021-01-24,84.9,3,Great event!
+10920,Member_919,Operations,Member,City College,2022-08-15,64.8,4,Not relevant to me
+10921,Member_920,Marketing,Member,Private Univ,2021-03-23,,7,Great event!
+10922,Member_921,Legal,Member,State Univ,2023-09-23,83.2,5,Food was cold
+10923,Member_922,,Volunteer,Private Univ,2023-06-08,71.5,2,Food was cold
+10924,Member_923,IT,Member,Tech Inst,2023-08-04,77.3,3,Hard to find parking
+10925,Member_924,Finance,Volunteer,Private Univ,2021-02-10,60.9,6,Loved the speaker
+10926,Member_925,Operations,Lead,Private Univ,2021-07-03,64.4,2,Not relevant to me
+10927,Member_926,Finance,Member,City College,2022-09-18,71.1,8,Too crowded
+10928,Member_927,HR,Volunteer,City College,2021-11-25,80.4,9,Networking was good
+10929,Member_928,IT,Member,Tech Inst,2022-08-25,88.1,3,Food was cold
+10930,Member_929,Operations,Volunteer,Tech Inst,2023-01-24,87.0,6,Great event!
+10931,Member_930,IT,Member,City College,2023-01-17,48.2,6,Excellent workshop
+10932,Member_931,Legal,Member,State Univ,2023-09-23,86.0,6,Great event!
+10933,Member_932,HR,Member,State Univ,2021-01-25,75.9,2,Well organized
+10934,Member_933,,Member,Private Univ,2021-08-05,69.4,1,Great event!
+10935,Member_934,,Member,Tech Inst,2023-03-10,58.3,4,Loved the speaker
+10936,Member_935,IT,Member,Private Univ,2022-05-11,,2,Loved the speaker
+10937,Member_936,Finance,Member,Tech Inst,2022-04-30,80.7,2,Food was cold
+10938,Member_937,,Member,City College,2021-04-09,61.3,5,Too crowded
+10939,Member_938,Operations,Member,Tech Inst,2022-02-02,89.2,5,Great event!
+10940,Member_939,Marketing,Member,Tech Inst,2021-10-09,70.2,3,Needs more time
+10941,Member_940,HR,Member,City College,2023-06-01,47.9,5,Needs more time
+10942,Member_941,Legal,Member,City College,2021-10-22,102.3,10,Networking was good
+10943,Member_942,IT,Member,Private Univ,2021-11-26,,6,Well organized
+10944,Member_943,HR,Member,State Univ,2021-04-06,82.6,3,Not relevant to me
+10945,Member_944,Operations,Lead,City College,2021-11-17,66.9,5,Hard to find parking
+10946,Member_945,Marketing,Member,State Univ,2022-11-25,95.7,5,Loved the speaker
+10947,Member_946,IT,Member,Private Univ,2023-07-11,84.4,8,Hard to find parking
+10948,Member_947,Finance,Member,State Univ,2022-07-03,81.2,2,Well organized
+10949,Member_948,Operations,Officer,State Univ,2023-09-27,90.3,7,Not relevant to me
+10950,Member_949,IT,Volunteer,Tech Inst,2022-10-12,96.3,4,Loved the speaker
+10951,Member_950,Operations,Volunteer,Private Univ,2023-03-11,105.8,2,Excellent workshop
+10952,Member_951,Legal,Lead,City College,2023-05-11,74.6,4,Loved the speaker
+10953,Member_952,Finance,Lead,City College,2023-09-20,71.5,6,Too crowded
+10954,Member_953,Finance,Member,City College,2022-04-02,50.5,1,Loved the speaker
+10955,Member_954,HR,Member,Private Univ,2022-06-13,79.0,3,Loved the speaker
+10956,Member_955,Operations,Member,State Univ,2021-11-10,76.6,5,Needs more time
+10957,Member_956,Marketing,Member,City College,2022-04-29,86.2,2,Well organized
+10958,Member_957,Legal,Lead,Private Univ,2022-05-13,68.9,3,Needs more time
+10959,Member_958,Legal,Member,State Univ,2022-08-19,79.8,3,Hard to find parking
+10960,Member_959,Legal,Volunteer,State Univ,2022-09-11,79.4,2,Networking was good
+10961,Member_960,Operations,Member,Private Univ,2022-01-12,45.9,4,Well organized
+10962,Member_961,Marketing,Member,State Univ,2022-01-03,73.0,5,Great event!
+10963,Member_962,Legal,Member,Private Univ,2021-10-04,95.8,7,Well organized
+10964,Member_963,Finance,Member,State Univ,2022-09-26,86.1,3,Needs more time
+10965,Member_964,,Officer,Tech Inst,2021-11-12,105.1,1,Too crowded
+10966,Member_965,,Lead,Tech Inst,2023-01-30,92.0,5,Needs more time
+10967,Member_966,Operations,Member,City College,2021-04-03,,4,Not relevant to me
+10968,Member_967,Finance,Member,Private Univ,2021-08-22,68.1,7,Not relevant to me
+10969,Member_968,Legal,Member,State Univ,2022-09-10,76.2,4,Hard to find parking
+10970,Member_969,Finance,Member,Private Univ,2021-03-18,85.5,6,Needs more time
+10971,Member_970,Operations,Member,Tech Inst,2022-05-09,53.9,5,Great event!
+10972,Member_971,,Member,Private Univ,2021-12-01,72.5,3,Not relevant to me
+10973,Member_972,Operations,Officer,State Univ,2021-11-28,56.0,1,Food was cold
+10974,Member_973,Legal,Member,State Univ,2021-12-06,,6,Loved the speaker
+10975,Member_974,,Member,City College,2022-10-28,79.4,5,Excellent workshop
+10976,Member_975,Finance,Lead,Tech Inst,2021-02-17,74.0,5,Excellent workshop
+10977,Member_976,Legal,Volunteer,Tech Inst,2022-01-15,80.8,3,Great event!
+10978,Member_977,HR,Officer,Private Univ,2022-12-17,61.4,7,Networking was good
+10979,Member_978,,Member,City College,2021-11-21,74.2,1,Great event!
+10980,Member_979,Finance,Officer,State Univ,2022-07-17,75.3,4,Networking was good
+10981,Member_980,HR,Officer,Tech Inst,2021-08-20,71.6,6,Too crowded
+10982,Member_981,IT,Member,Tech Inst,2021-03-04,93.7,5,Great event!
+10983,Member_982,,Officer,State Univ,2022-07-25,71.1,5,Needs more time
+10984,Member_983,Legal,Member,City College,2021-06-06,85.8,4,Too crowded
+10985,Member_984,Legal,Volunteer,City College,2022-01-10,75.9,7,Well organized
+10986,Member_985,Operations,Lead,Private Univ,2021-02-01,84.5,3,Too crowded
+10987,Member_986,Marketing,Officer,Tech Inst,2021-11-05,65.9,4,Food was cold
+10988,Member_987,Legal,Member,Private Univ,2023-05-14,54.2,4,Hard to find parking
+10989,Member_988,,Volunteer,City College,2023-08-27,72.2,4,Food was cold
+10990,Member_989,Finance,Member,City College,2021-11-23,94.9,1,Great event!
+10991,Member_990,HR,Member,Private Univ,2021-05-25,70.5,9,Loved the speaker
+10992,Member_991,Legal,Member,Tech Inst,2021-09-16,65.5,6,Excellent workshop
+10993,Member_992,Marketing,Member,City College,2022-01-01,70.4,1,Food was cold
+10994,Member_993,Legal,Lead,State Univ,2022-07-20,62.5,4,Well organized
+10995,Member_994,HR,Officer,Private Univ,2021-12-20,57.0,7,Not relevant to me
+10996,Member_995,Finance,Volunteer,State Univ,2022-03-14,74.8,4,Great event!
+10997,Member_996,Finance,Officer,Private Univ,2021-02-06,,4,Excellent workshop
+10998,Member_997,HR,Member,State Univ,2021-02-19,66.7,7,Hard to find parking
+10999,Member_998,Legal,Member,Private Univ,2022-08-11,50.5,6,Not relevant to me
+11000,Member_999,Operations,Lead,Private Univ,2023-05-07,63.9,4,Loved the speaker
